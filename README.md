@@ -1,4 +1,4 @@
-# Hey, I'm Haruka 👋
+# 神様、仏様、俺様 Hey, I'm Haruka 👋
 
 > 果敢で大胆不敵、向かうところ敵なし。
 
